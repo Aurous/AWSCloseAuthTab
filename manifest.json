@@ -1,8 +1,13 @@
 {
-  "name": "AWSCloseAuthTab",
-  "action": {},
   "manifest_version": 3,
-  "version": "0.1",
+  "name": "AWSCloseAuthTab",
+  "version": "0.2",
+  "description": "Closes the leftover browser tab after you sign in to AWS VPN Client.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "content_scripts": [
     {
       "run_at": "document_end",
