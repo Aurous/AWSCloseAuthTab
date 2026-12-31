@@ -30,3 +30,7 @@ The tests use Node's built-in test runner (Node 22 or later), with nothing to in
 ```sh
 node --test
 ```
+
+## License
+
+[MIT](LICENSE)
